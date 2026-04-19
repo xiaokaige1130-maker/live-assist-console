@@ -1,0 +1,35 @@
+{
+  "obs": {
+    "host": "127.0.0.1",
+    "port": 4455,
+    "password": "demo-password",
+    "enabled": false,
+    "default_scene": "商品讲解"
+  },
+  "tts": {
+    "provider": "mock",
+    "output_dir": "cache/audio",
+    "voice": "zh-CN-demo",
+    "sample_rate": 22050
+  },
+  "hotkeys": {
+    "next_line": "Ctrl+Alt+Down",
+    "prev_line": "Ctrl+Alt+Up",
+    "play_line": "Ctrl+Alt+P",
+    "switch_scene": "Ctrl+Alt+S"
+  },
+  "risk_control": {
+    "blocked_words": [
+      "绝对治愈",
+      "包治百病",
+      "100%减肥",
+      "国家级认证疗效",
+      "稳赚不赔"
+    ],
+    "strict_mode": false
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/app.log"
+  }
+}
